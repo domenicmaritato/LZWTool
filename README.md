@@ -42,7 +42,3 @@ The compressed stream includes metadata and control markers to maintain synchron
 - Binary stream processing
 - Variable-width codewords
 - Command-line argument parsing
-
-## Project Context
-
-Developed as part of Algorithms and Data Structures coursework at the University of Pittsburgh. The project explores compression algorithms, efficient data representation, and custom data structures.
